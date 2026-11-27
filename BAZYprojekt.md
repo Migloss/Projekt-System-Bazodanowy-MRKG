@@ -24,14 +24,10 @@
 
 # 1.  Zakres i krótki opis systemu
 
-(np. Cel projektu, słowny opis realizowanego systemu systemu)
-
 Celem projektu jest stworzenie bazy danych dla systemu hotelowego służącego do zarządzania rezerwacjami miejsc noclegowych. System umożliwia zarządzanie pokojami hotelowymi, rezerwacjami, przypisywaniem konkretnych pokoi, obsługą statusów rezerwacji oraz rejestrowaniem płatności.
 
 
 # 2.	Wymagania i funkcje systemu
-
-(np. lista wymagań, np. historyjki użytkownika, np. przypadki użycia itp.)
 
 ## Wymagania systemu
 
@@ -99,14 +95,10 @@ Użytkownik wyszukuje rezerwacje według typu pokoju, zakresu dat lub statusu.
 
 ## Schemat bazy danych
 
-(diagram (rysunek) przedstawiający schemat bazy danych) 
-
 <img width="1205" height="728" alt="image" src="https://github.com/user-attachments/assets/b3a6412d-2550-452c-bcac-94364a882dff" />
 
 
 ## Opis poszczególnych tabel
-
-(Dla każdej tabeli opis w formie tabelki)
 
 
 Nazwa tabeli: (nazwa tabeli)
@@ -198,8 +190,6 @@ Przechowuje ona dopiero konkretne pokoje przypisane do rezerwacji, np. pokój nu
 # 4.	Implementacja
 
 ## Kod poleceń DDL
-
-(dla każdej tabeli należy wkleić kod DDL polecenia tworzącego tabelę)
 
 ### RoomTypes
 ```sql
@@ -301,8 +291,6 @@ CREATE TABLE Transactions (
 ```
 
 ## Widoki
-
-(dla każdego widoku należy wkleić kod polecenia definiującego widok wraz z komentarzem)
 
 ### View_BookingDetails
 
@@ -412,9 +400,6 @@ SELECT * FROM View_PaymentSummary;
 ```
 
 ## Procedury
-
-(dla każdej procedury/funkcji należy wkleić kod polecenia definiującego procedurę wraz z komentarzem)
-
 
 
 ### AddBooking
@@ -717,8 +702,6 @@ SELECT dbo.GetPaidAmountForBooking(1);
 ```
 
 ## Triggery
-
-(dla każdego triggera należy wkleić kod polecenia definiującego trigger wraz z komentarzem)
 
 ### trg_CheckBookingDates
  
