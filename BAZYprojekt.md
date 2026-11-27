@@ -101,9 +101,6 @@ Użytkownik wyszukuje rezerwacje według typu pokoju, zakresu dat lub statusu.
 ## Opis poszczególnych tabel
 
 
-Nazwa tabeli: (nazwa tabeli)
-- Opis: (opis tabeli, komentarz)
-
 ### RoomTypes
 Opis: Tabela przechowuje typy pokoi dostępnych w hotelu.
 | Nazwa atrybutu | Typ           | Opis/Uwagi                          |
